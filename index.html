@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Tells the browser this is HTML5 -->
+    <meta charset="utf-8">
+
+    <!-- Makes the page scale correctly on phones/tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- This is the text that shows in the browser tab -->
+    <title>Faerytech – Small Business Website Template</title>
+
+    <!-- Bootstrap 5 CSS (design system: grid, buttons, spacing, etc.) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    >
+
+    <!-- Your custom styles (we'll use this later to theme per client) -->
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <!-- We'll put all visible page content inside <main> -->
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+  <div class="container">
+    <!-- Brand / Logo -->
+    <a class="navbar-brand fw-bold" href="#hero">Faerytech</a>
+
+    <!-- Mobile toggle button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#portfolio">Portfolio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <main>
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text column -->
+        <div class="col-md-6">
+          <h1 class="display-4 fw-bold mb-3">
+            Clean, modern websites for small businesses.
+          </h1>
+          <p class="lead mb-4">
+            Faerytech builds fast, mobile-friendly sites you can be proud to send your customers to.
+          </p>
+          <a href="#contact" class="btn btn-primary btn-lg">
+            Book a free consult
+          </a>
+        </div>
+
+        <!-- Optional image/placeholder column -->
+        <div class="col-md-6 d-none d-md-block">
+          <div class="bg-light border rounded-3 p-5 text-center">
+            <span class="text-muted">
+              Hero image / mockup goes here
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Portfolio Carousel Section -->
+<section id="portfolio" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Recent Work</h2>
+      <p class="text-muted">A rotating showcase of clean, modern websites built for small businesses.</p>
+    </div>
+
+    <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="ratio ratio-16x9 bg-white shadow-sm d-flex align-items-center justify-content-center">
+                Screenshot 1
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="ratio ratio-16x9 bg-white shadow-sm d-flex align-items-center justify-content-center">
+                Screenshot 2
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="ratio ratio-16x9 bg-white shadow-sm d-flex align-items-center justify-content-center">
+                Screenshot 3
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="ratio ratio-16x9 bg-white shadow-sm d-flex align-items-center justify-content-center">
+                Screenshot 4
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="ratio ratio-16x9 bg-white shadow-sm d-flex align-items-center justify-content-center">
+                Screenshot 5
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="ratio ratio-16x9 bg-white shadow-sm d-flex align-items-center justify-content-center">
+                Screenshot 6
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+<!-- About + Contact Split Section -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+
+      <!-- Left: About Section -->
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-4">About Me</h2>
+        <p class="mb-4">
+          I build clean, modern websites for small businesses that need a strong online presence.
+          Whether you're running a lawn care service, a maid service, or any local business,
+          I create fast, mobile-friendly sites that help you grow and connect with customers.
+        </p>
+
+        <h5 class="fw-semibold">What I Offer</h5>
+        <ul class="list-unstyled mt-3">
+          <li class="mb-2">• Custom website design</li>
+          <li class="mb-2">• Mobile‑friendly layouts</li>
+          <li class="mb-2">• Ongoing updates & support</li>
+          <li class="mb-2">• Booking & scheduling integration</li>
+        </ul>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-4">Get in Touch</h2>
+        <p class="text-muted mb-4">
+          Have questions or want to get started? Send a message or book a call.
+        </p>
+
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Your name">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="you@example.com">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="How can I help?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">
+            Send Message
+          </button>
+        </form>
+
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-outline-primary btn-lg">
+            Book a Call
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Services</h2>
+          <p class="text-muted">
+            Clear, simple packages your clients can understand at a glance.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 card-title">Starter Website</h3>
+                <p class="card-text">
+                  A clean, mobile-friendly site for small businesses just getting online.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 card-title">Growth Package</h3>
+                <p class="card-text">
+                  Extra pages, portfolio, and contact form to help you convert more visitors.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 card-title">Care & Updates</h3>
+                <p class="card-text">
+                  Ongoing updates so your site stays fresh, secure, and on-brand.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+<footer class="py-4 bg-white border-top">
+  <div class="container text-center">
+    <p class="mb-1 fw-semibold">Faery Tech</p>
+    <p class="text-muted small mb-2">Clean, modern websites for small businesses.</p>
+
+    <p class="text-muted small mb-0">
+      © 2026 Faerytech. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+    <!-- Bootstrap JS (for interactive components like nav toggles, modals, etc.) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
